@@ -65,7 +65,7 @@ def words(text, italic=()):
 
 
 # ───────────── shell ─────────────
-def head(title, desc, path, depth, og="site", og_alt=None, ld=None):
+def head(title, desc, path, depth, og="site", og_alt=None, ld=None, og_size=(1200, 630)):
     r = "../" * depth
     url = BASE + "/" + path if BASE else ""
     og_rel = og if og.startswith("media/") else "assets/og/%s.jpg" % og
@@ -88,7 +88,7 @@ def head(title, desc, path, depth, og="site", og_alt=None, ld=None):
 {('<link rel="canonical" href="%s">' % e(url)) if url else ''}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{e(S['name'])}">
 <meta property="og:title" content="{e(full)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{e(og_url)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="{e(og_url)}"><meta property="og:image:width" content="{og_size[0]}"><meta property="og:image:height" content="{og_size[1]}">
 <meta property="og:image:alt" content="{e(og_alt or title + ' — The Style Edit')}">
 {('<meta property="og:url" content="%s">' % e(url)) if url else ''}
 <meta name="twitter:card" content="summary_large_image">
@@ -145,13 +145,15 @@ def card(p, depth):
     r = "../" * depth
     s = SC.get(p["showcase"], {"name": ""})
     img = p.get("image")
-    well = ('<img src="%sassets/%s" alt="%s" loading="lazy">' % (r, e(img), e(p["name"]))) if img and media(img) \
+    well = ('<img src="%sassets/%s" alt="%s" loading="lazy" width="1000" height="1000">' % (r, e(img), e(p["name"]))) if img and media(img) \
         else '<span class="ph">Maker photo</span>'
     has_guide = bool(p.get("facts") or p.get("catch"))
+    if has_guide:
+        well = '<a href="%sp/%s/" tabindex="-1" aria-hidden="true">%s</a>' % (r, e(p["slug"]), well)
     guide = ('<a class="g" href="%sp/%s/">Read the guide</a>' % (r, e(p["slug"]))) if has_guide else ""
     ai = '<span class="sr"> (AI-assisted image)</span>' if p.get("ai_image") else ""
     return f"""<article class="card rv"><div class="well">{well}{ai}</div>
-<p class="k">{e(s['name'])}</p><p class="n">{e(p.get('brand',''))+' ' if p.get('brand') else ''}{e(p['name'])}</p>
+<p class="k">{e(s['name'])}</p><p class="n">{('<a href="%sp/%s/">' % (r, e(p['slug']))) if has_guide else ''}{('<span class="b">%s</span> ' % e(p['brand'])) if p.get('brand') else ''}{e(p['name'])}{'</a>' if has_guide else ''}</p>
 <p class="wy">{e(p.get('why',''))}</p>{guide}<span class="sp"></span>
 <a class="btn pri" href="{e(amazon(p))}" rel="sponsored nofollow noopener" target="_blank">Shop on Amazon {ARROW}</a></article>"""
 
@@ -185,7 +187,9 @@ def home():
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": S["name"], "description": S["description"]}
     if BASE:
         ld["url"] = BASE + "/"
-    latest = "".join(card(p, 0) for p in PRODUCTS[:8]) if PRODUCTS else ""
+    pools = [[p for p in PRODUCTS if p["showcase"] == sc["slug"]] for sc in SHOWCASES]
+    mixed = [pool[i] for i in range(max([len(x) for x in pools] or [0])) for pool in pools if i < len(pool)]
+    latest = "".join(card(p, 0) for p in mixed[:8]) if PRODUCTS else ""
     latest_block = ('<div class="grid">%s</div>' % latest) if latest else \
         ('<div class="empty rv"><b>The first edit is on its way.</b><span>Every pick is checked against the '
          'maker\'s own page before it goes up here. Follow along to see it first.</span>'
@@ -227,14 +231,15 @@ def home():
 
 def showcase(s):
     items = [p for p in PRODUCTS if p["showcase"] == s["slug"]]
-    jump = "".join('<a class="chip" href="#%s">%s</a>' % (l["slug"], e(l["name"])) for l in s["lists"])
+    cnt = {l["slug"]: len([p for p in items if p.get("list") == l["slug"]]) for l in s["lists"]}
+    jump = "".join('<a class="chip" href="#%s">%s<span class="c">%s</span></a>' % (l["slug"], e(l["name"]), cnt[l["slug"]] or "soon") for l in s["lists"])
     lists = ""
     for l in s["lists"]:
         ps = [p for p in items if p.get("list") == l["slug"]]
         inner = ('<div class="grid">%s</div>' % "".join(card(p, 1) for p in ps)) if ps else \
             '<div class="empty"><b>Picks for this list are being checked.</b><span>They go up once every detail is confirmed on the maker\'s page.</span></div>'
         lists += f"""<section class="list-sec" id="{l['slug']}"><div class="head rv"><p class="kicker">{e(s['name'])} · Idea List</p>
-<h2 class="h2">{e(l['name'])}</h2><p>{e(l['blurb'])}</p></div>{inner}</section>"""
+<h2 class="h2">{e(l['name'])}</h2><p>{e(l['blurb'])}</p>{('<p class="count">%d %s</p>' % (len(ps), 'pick' if len(ps) == 1 else 'picks')) if ps else ''}</div>{inner}</section>"""
     note = '<p class="note rv" style="margin-top:var(--s-7)">%s</p>' % e(s["note"]) if s.get("note") else ""
     others = [o for o in SHOWCASES if o["slug"] != s["slug"]]
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -268,14 +273,25 @@ def guide(p):
     ai = '<p class="src">Image note: this image was made with AI from the maker\'s real product photo.</p>' if p.get("ai_image") else ""
     name = ((p.get("brand", "") + " ") if p.get("brand") else "") + p["name"]
     og = img if img and media(img) else s["slug"]
-    body = head(name, p.get("why", s["intro"]), "p/%s/" % p["slug"], 2, og) + header(2, s["slug"]) + f"""
+    ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": S["name"], **({"item": BASE + "/"} if BASE else {})},
+        {"@type": "ListItem", "position": 2, "name": s["name"], **({"item": "%s/%s/" % (BASE, s["slug"])} if BASE else {})},
+        {"@type": "ListItem", "position": 3, "name": name, **({"item": "%s/p/%s/" % (BASE, p["slug"])} if BASE else {})}]}
+    same = [q for q in PRODUCTS if q["slug"] != p["slug"] and q.get("list") == p.get("list")]
+    rest = [q for q in PRODUCTS if q["slug"] != p["slug"] and q["showcase"] == p["showcase"] and q not in same]
+    more = (same + rest)[:4]
+    related = ('<section class="sec band"><div class="wrap"><div class="sec-head rv"><div><p class="kicker">Pairs well with</p>'
+               '<h2 class="h2">More from %s</h2></div><a class="go" href="../../%s/">See the full edit %s</a></div>'
+               '<div class="grid">%s</div></div></section>' % (e(s["name"]), s["slug"], ARROW, "".join(card(q, 2) for q in more))) if more else ""
+    body = head(name, p.get("why", s["intro"]), "p/%s/" % p["slug"], 2, og, "%s — maker's product photo" % name, ld,
+                (1000, 1000) if og.startswith("media/") else (1200, 630)) + header(2, s["slug"]) + f"""
 <main id="main"><div class="wrap guide">
 <figure class="well rv">{well}</figure>
 <div class="rv" style="--d:1"><p class="kicker"><a href="../../{s['slug']}/{('#' + lst['slug']) if lst else ''}" style="text-decoration:none">{e(s['name'])}{(' · ' + e(lst['name'])) if lst else ''}</a></p>
 <h1 class="h1">{e(name)}</h1><p class="lead" style="margin-top:var(--s-4)">{e(p.get('why',''))}</p>
 <div class="row" style="margin-top:var(--s-6)"><a class="btn pri" href="{e(amazon(p))}" rel="sponsored nofollow noopener" target="_blank">Shop on Amazon {ARROW}</a>{vid}</div>
 {('<ul class="facts" style="margin-top:var(--s-7)">%s</ul>' % facts) if facts else ''}{catch}{src}{ai}
-<p class="src">{DISCLOSURE}</p></div></div></main>""" + footer(2)
+<p class="src">{DISCLOSURE}</p></div></div>{related}</main>""" + footer(2)
     write("p/%s/index.html" % p["slug"], body)
 
 

@@ -117,12 +117,15 @@ em.it{font-style:italic}
 @media(min-width:720px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1040px){.grid{grid-template-columns:repeat(4,1fr)}}
 .card{display:flex;flex-direction:column;gap:var(--s-2)}
-.card .well{aspect-ratio:4/5;background:var(--oat);display:grid;place-items:center;overflow:hidden;position:relative}
-.card .well img{width:82%;height:82%;object-fit:contain;mix-blend-mode:multiply;transition:transform 1s var(--ease)}
+.card .well{aspect-ratio:1/1;background:var(--oat);display:grid;place-items:center;overflow:hidden;position:relative;isolation:isolate}
+.card .well>a{display:block;width:100%;height:100%}
+.card .well img{display:block;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;transition:transform 1.2s var(--ease)}
 .card:hover .well img{transform:scale(1.04)}
 .card .well .ph{font-size:13px;color:var(--muted)}
 .card .k{font:600 11px/1 var(--sans);letter-spacing:var(--ls-kicker);text-transform:uppercase;color:var(--accent);margin-top:var(--s-2)}
 .card .n{font-weight:500;line-height:1.35}
+.card .n .b{display:block;font:400 italic 15px/1.3 var(--serif);color:var(--ink-2);margin-bottom:2px}
+.card .n a:hover{text-decoration:underline;text-underline-offset:3px}
 .card .n a{text-decoration:none}
 .card .wy{color:var(--ink-2);font-size:15px;line-height:1.5}
 .card .g{font-size:14px;text-underline-offset:3px;margin-top:var(--s-1)}
@@ -144,10 +147,11 @@ em.it{font-style:italic}
 .follow .soon{color:var(--muted);font-size:15px}
 
 /* guide */
-.guide{display:grid;gap:var(--s-7);padding:var(--s-8) 0}
+.guide{display:grid;gap:var(--s-7);padding-block:var(--s-8)}
 @media(min-width:900px){.guide{grid-template-columns:1fr 1fr;align-items:start}}
-.guide .well{aspect-ratio:4/5;background:var(--oat);display:grid;place-items:center}
-.guide .well img{width:80%;height:80%;object-fit:contain;mix-blend-mode:multiply}
+.guide .well{aspect-ratio:1/1;background:var(--oat);overflow:hidden;isolation:isolate;margin:0}
+@media(min-width:900px){.guide .well{position:sticky;top:var(--s-7)}}
+.guide .well img{display:block;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
 .guide .facts li{padding:var(--s-3) 0;border-top:1px solid var(--line);color:var(--ink-2)}
 .guide .catch{background:var(--oat);padding:var(--s-5);margin-top:var(--s-6)}
 .guide .catch .kicker{margin-bottom:var(--s-2)}
@@ -198,3 +202,9 @@ em.it{font-style:italic}
   .js .rv{opacity:1;transform:none;transition:none}
   .scene{transition:none}
 }
+
+/* list counts */
+.chip .c{font-size:11px;letter-spacing:.04em;color:var(--muted);margin-left:.5em}
+.list-sec .head .count{font:600 11px/1 var(--sans);letter-spacing:var(--ls-kicker);text-transform:uppercase;color:var(--muted);margin-top:var(--s-3)}
+.sec-head .go{display:inline-flex;align-items:center;gap:.4em;font-size:14px;white-space:nowrap}
+.sec-head .go svg{width:16px;height:16px}

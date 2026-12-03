@@ -3,14 +3,14 @@
   "tagline": "Effortless, edited everyday essentials.",
   "description": "Fewer, better things for the wardrobe, the home and the daily routine — chosen with care and checked against the maker.",
   "base_url": "https://thestyleeditpicks.com",
-  "amazon_tag": "",
+  "amazon_tag": "thestyleeditpicks-20",
   "storefront_url": "",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "social": {
     "instagram": "",
     "tiktok": "",
     "pinterest": "",
-    "youtube": ""
+    "youtube": "https://www.youtube.com/@TheStyleEditPicks"
   },
   "showcases": [
     {
@@ -151,5 +151,383 @@
       ]
     }
   ],
-  "products": []
+  "products": [
+    {
+      "slug": "levis-501-original",
+      "brand": "Levi's",
+      "name": "501 Original Fit Jeans",
+      "showcase": "outfits",
+      "list": "neutral-capsule",
+      "asin": "B09Z1YPMW2",
+      "maker_url": "https://www.levi.com/US/en_US/clothing/women/jeans/straight/501-original-fit-womens-jeans/p/125010373",
+      "why": "The straight-leg jean the whole capsule is built around. It goes with ivory knits, camel coats and white tees.",
+      "facts": [
+        "Signature button fly",
+        "Straight leg, cut in the original 501 fit",
+        "Light washes are 100% cotton, non-stretch",
+        "Levi's lists the rise as high; the Amazon listing says mid. Check the size chart"
+      ],
+      "catch": "Rigid cotton with no stretch. It softens with wear, but the first few wears feel stiff.",
+      "added": "2026-12-03",
+      "image": "media/products/levis-501-original.jpg"
+    },
+    {
+      "slug": "spanx-airessentials-wide-leg",
+      "brand": "SPANX",
+      "name": "AirEssentials Wide Leg Pant",
+      "showcase": "outfits",
+      "list": "elevated-basics",
+      "asin": "B09Z23V773",
+      "maker_url": "https://www.spanx.com/products/spanx-airessentials-wide-leg-pant-timeless-navy",
+      "why": "Looks like a tailored trouser and feels like loungewear. One pair covers travel days, errands and the sofa.",
+      "facts": [
+        "SPANX's signature spacer fabric, light and smooth",
+        "Relaxed wide leg that drapes",
+        "4-way stretch",
+        "Maker pitches it for travel, errands and lounging"
+      ],
+      "catch": "A soft, drapey knit, not a crisp trouser. It reads relaxed rather than office-sharp.",
+      "added": "2026-12-03",
+      "image": "media/products/spanx-airessentials-wide-leg.jpg"
+    },
+    {
+      "slug": "champion-powerblend-crew",
+      "brand": "Champion",
+      "name": "Powerblend Crewneck Sweatshirt",
+      "showcase": "outfits",
+      "list": "weekend-ease",
+      "asin": "B09PF51YQH",
+      "maker_url": "https://www.champion.com/products/champion-powerblend-crewneck-sweatshirt-script-logo-oxford-grey-heather",
+      "why": "The heather-grey crew you reach for every Saturday. Throw it over leggings, jeans or a slip skirt.",
+      "facts": [
+        "Midweight brushed Powerblend fleece",
+        "Low-pill, low-shrink construction",
+        "Ribbed collar, cuffs and hem",
+        "Loose fit with the classic script logo"
+      ],
+      "catch": "The script logo is part of the look. If you want a plain sweatshirt, this isn't it.",
+      "added": "2026-12-03",
+      "image": "media/products/champion-powerblend-crew.jpg"
+    },
+    {
+      "slug": "barefoot-dreams-cozychic-throw",
+      "brand": "Barefoot Dreams",
+      "name": "CozyChic Throw",
+      "showcase": "home",
+      "list": "warm-minimal",
+      "asin": "B0CBQKTWG4",
+      "maker_url": "https://www.barefootdreams.com/products/copy-of-cozychic-throw-all-colors",
+      "why": "A soft, lived-in texture for the sofa or the end of the bed, in quiet neutral colours.",
+      "facts": [
+        "CozyChic medium-weight knit, light enough to use year-round",
+        "Maker says it won't shrink, pill or wrinkle",
+        "Many neutral colours",
+        "Machine wash cold; skip fabric softener"
+      ],
+      "catch": "It's an investment for a throw. Similar plush throws cost a fraction of the price.",
+      "added": "2026-12-03",
+      "image": "media/products/barefoot-dreams-cozychic-throw.jpg"
+    },
+    {
+      "slug": "nest-bamboo-candle",
+      "brand": "NEST New York",
+      "name": "Bamboo 3-Wick Candle",
+      "showcase": "home",
+      "list": "quiet-luxury",
+      "asin": "B0F7Y62KQJ",
+      "maker_url": "https://www.nestnewyork.com/products/bamboo-3-wick-candle",
+      "why": "A clean, green scent that makes a room feel finished, in a simple glass vessel that suits any shelf.",
+      "facts": [
+        "Scent: white florals, lush green notes and sparkling citrus",
+        "Three wicks, sized for a living room",
+        "Comes boxed, so it's ready to give"
+      ],
+      "catch": "Three wicks burn through faster than a single-wick candle. Save it for evenings you're home.",
+      "added": "2026-12-03",
+      "image": "media/products/nest-bamboo-candle.jpg"
+    },
+    {
+      "slug": "le-creuset-dutch-oven",
+      "brand": "Le Creuset",
+      "name": "Signature Round Dutch Oven, 5.5 qt",
+      "showcase": "home",
+      "list": "quiet-luxury",
+      "asin": "B00VWMFLQI",
+      "maker_url": "https://www.lecreuset.com/signature-round-dutch-oven-flame-5-5-qt/21177026090511.html",
+      "why": "The one pot that lives on the stove. It cooks everything from soup to bread, and it lasts for decades.",
+      "facts": [
+        "Enameled cast iron; no seasoning needed",
+        "5.5 qt, which the maker says serves 5–6",
+        "Works on every cooktop, including induction",
+        "Oven-safe to 500°F",
+        "Made in France, with a lifetime warranty"
+      ],
+      "catch": "It's heavy, especially when full. The maker also recommends hand washing to keep the enamel looking new.",
+      "added": "2026-12-03",
+      "image": "media/products/le-creuset-dutch-oven.jpg"
+    },
+    {
+      "slug": "cozy-earth-bamboo-sheets",
+      "brand": "Cozy Earth",
+      "name": "Bamboo Sheet Set",
+      "showcase": "home",
+      "list": "bed-and-bath",
+      "asin": "B09ZVS9LF2",
+      "maker_url": "https://www.cozyearth.com/products/bamboo-sheet-set",
+      "why": "Silky, cool sheets in soft neutrals. Bedding is the easiest way to make a bedroom feel like a hotel.",
+      "facts": [
+        "100% viscose from bamboo",
+        "Oversized fit with a gentle drape",
+        "Maker says they soften with every wash",
+        "Set includes a flat sheet, fitted sheet and two pillowcases"
+      ],
+      "catch": "Bamboo viscose needs gentle care: wash cold and skip fabric softener, or the finish dulls.",
+      "added": "2026-12-03",
+      "image": "media/products/cozy-earth-bamboo-sheets.jpg"
+    },
+    {
+      "slug": "zimasilk-silk-pillowcase",
+      "brand": "ZIMASILK",
+      "name": "19 Momme Mulberry Silk Pillowcase",
+      "showcase": "home",
+      "list": "bed-and-bath",
+      "asin": "B01LVU7THF",
+      "maker_url": "https://www.zimasilk.com/products/19-momme-silk-pillowcase-copy",
+      "why": "A small swap that feels like a treat every night. It's smooth and cool, and kinder to a blowout.",
+      "facts": [
+        "100% 6A-grade mulberry silk",
+        "19 momme weight",
+        "OEKO certified dyes, per the maker",
+        "Many colours to match your bedding"
+      ],
+      "catch": "Silk needs a gentle wash: cool water, mild soap, no wringing.",
+      "added": "2026-12-03",
+      "image": "media/products/zimasilk-silk-pillowcase.jpg"
+    },
+    {
+      "slug": "pavoi-chunky-hoops",
+      "brand": "PAVOI",
+      "name": "Round Chunky Hoop Earrings",
+      "showcase": "accessories",
+      "list": "everyday-gold",
+      "asin": "B0BKNPPSDL",
+      "maker_url": "https://www.pavoi.com/products/round-chunky-hoops",
+      "why": "Simple gold hoops that go with everything and are light enough to forget you're wearing them.",
+      "facts": [
+        "14K gold plated",
+        "Lightweight, for all-day wear",
+        "Hypoallergenic; nickel, lead and cadmium free, per the maker",
+        "Several sizes"
+      ],
+      "catch": "Plated, not solid gold, so the finish can wear over time. Size and post details differ between the maker and Amazon, so check the listing.",
+      "added": "2026-12-03",
+      "image": "media/products/pavoi-chunky-hoops.jpg"
+    },
+    {
+      "slug": "kendra-scott-elisa",
+      "brand": "Kendra Scott",
+      "name": "Elisa Pendant Necklace",
+      "showcase": "accessories",
+      "list": "everyday-gold",
+      "asin": "B00RYURH8M",
+      "maker_url": "https://www.kendrascott.com/jewelry/necklaces/elisa-pendant-necklace-in-gold/elisa-gld.html",
+      "why": "A small, polished stone on a fine chain: the everyday necklace that layers with everything.",
+      "facts": [
+        "14K gold plated over brass",
+        "Pendant about 0.63\" × 0.38\"",
+        "15\" chain with a 2\" extender",
+        "Many stone colours; rose quartz shown"
+      ],
+      "catch": "Plated jewelry. Take it off to shower or swim to keep the finish.",
+      "added": "2026-12-03",
+      "image": "media/products/kendra-scott-elisa.jpg"
+    },
+    {
+      "slug": "ray-ban-erika",
+      "brand": "Ray-Ban",
+      "name": "Erika Classic Sunglasses",
+      "showcase": "accessories",
+      "list": "sunglasses",
+      "asin": "B005OBQMBQ",
+      "maker_url": "https://www.ray-ban.com/usa/sunglasses/RB4171erika%20classic-rubber%20havana/805289742470",
+      "why": "A soft, round frame in tortoise that flatters most faces and never looks dated.",
+      "facts": [
+        "Lightweight round frame with thin metal temples",
+        "Lenses block 100% of UV",
+        "Comes with a case and a cleaning cloth"
+      ],
+      "catch": "A small-to-medium fit. Wider faces may find it narrow, so check the size before you buy.",
+      "added": "2026-12-03",
+      "image": "media/products/ray-ban-erika.jpg"
+    },
+    {
+      "slug": "fossil-logan-wallet",
+      "brand": "Fossil",
+      "name": "Logan RFID Tab Clutch",
+      "showcase": "accessories",
+      "list": "belts-and-small-goods",
+      "asin": "B07G1W6LGS",
+      "maker_url": "https://www.fossil.com/en-us/products/logan-rfid-tab-clutch/SL7830200.html",
+      "why": "A slim, structured wallet in warm brown leather that holds a full day's cards and cash.",
+      "facts": [
+        "About 6.75\" × 3.5\" × 0.75\"",
+        "12 card slots plus an ID window",
+        "4 bill compartments",
+        "RFID-blocking lining"
+      ],
+      "catch": "It's a clutch-size wallet, too long for a back pocket or a mini bag.",
+      "added": "2026-12-03",
+      "image": "media/products/fossil-logan-wallet.jpg"
+    },
+    {
+      "slug": "necessaire-body-lotion",
+      "brand": "Nécessaire",
+      "name": "The Body Lotion, Multi-Peptide",
+      "showcase": "bodycare",
+      "list": "daily-hydration",
+      "asin": "B0DH7124N5",
+      "maker_url": "https://www.necessaire.com/products/the-body-lotion-450-ml-multi-peptide",
+      "why": "A clean, minimal daily lotion in a pump bottle that looks good on the bathroom shelf.",
+      "facts": [
+        "Large 450 ml pump bottle",
+        "Niacinamide and five peptides",
+        "Plant oils with vitamins C and E",
+        "Absorbs quickly with a non-greasy finish, per the maker"
+      ],
+      "catch": "The linked Amazon listing is the scented (Hinoki) version. The maker also sells it fragrance-free.",
+      "added": "2026-12-03",
+      "image": "media/products/necessaire-body-lotion.jpg"
+    },
+    {
+      "slug": "summer-fridays-lip-butter-balm",
+      "brand": "Summer Fridays",
+      "name": "Lip Butter Balm",
+      "showcase": "bodycare",
+      "list": "clean-beauty",
+      "asin": "B0C42HJRBF",
+      "maker_url": "https://www.summerfridays.com/products/lip-butter-balm",
+      "why": "The one lip product to keep in every bag: sheer, glossy and soft.",
+      "facts": [
+        "Vegan balm that conditions and softens dry lips, per the maker",
+        "Gives moisture and shine",
+        "Can double as an overnight lip mask",
+        "Several flavours; vanilla shown"
+      ],
+      "catch": "It's a squeeze tube, so it's easy to use too much. A little goes a long way.",
+      "added": "2026-12-03",
+      "image": "media/products/summer-fridays-lip-butter-balm.jpg"
+    },
+    {
+      "slug": "sol-de-janeiro-bum-bum-cream",
+      "brand": "Sol de Janeiro",
+      "name": "Brazilian Bum Bum Cream",
+      "showcase": "bodycare",
+      "list": "spa-at-home",
+      "asin": "B013XKHA4M",
+      "maker_url": "https://www.soldejaneiro.com/products/brazilian-bum-bum-cream",
+      "why": "A rich body cream with a warm, sunny scent. It turns an everyday shower into a small ritual.",
+      "facts": [
+        "Cheirosa 62 scent: salted caramel and pistachio",
+        "Guarana extract, cupuaçu butter and plant squalane",
+        "Fast-absorbing formula that hydrates skin, per the maker"
+      ],
+      "catch": "The scent is strong and lingers. Skip it if you prefer fragrance-free.",
+      "added": "2026-12-03",
+      "image": "media/products/sol-de-janeiro-bum-bum-cream.jpg"
+    },
+    {
+      "slug": "owala-freesip",
+      "brand": "Owala",
+      "name": "FreeSip Insulated Bottle, 24 oz",
+      "showcase": "wellness",
+      "list": "daily-wellness",
+      "asin": "B085DTZQNZ",
+      "maker_url": "https://www.owalalife.com/products/freesip",
+      "why": "Sip through the straw or tilt it back to swig, from one easy bottle you'll actually carry.",
+      "facts": [
+        "Built-in straw plus a wide-mouth opening",
+        "Push-button lid that locks closed",
+        "Insulated stainless steel keeps drinks cold up to 24 hours",
+        "Lid is dishwasher-safe"
+      ],
+      "catch": "Made for cold drinks only, not for coffee or tea. Wash the cup by hand.",
+      "added": "2026-12-03",
+      "image": "media/products/owala-freesip.jpg"
+    },
+    {
+      "slug": "theragun-mini",
+      "brand": "Therabody",
+      "name": "Theragun Mini (3rd Gen)",
+      "showcase": "wellness",
+      "list": "daily-wellness",
+      "asin": "B0DV7JN7ZD",
+      "maker_url": "https://www.therabody.com/products/theragun-mini-gen-3-black",
+      "why": "A palm-sized massage gun that fits in a tote, for after workouts or long desk days.",
+      "facts": [
+        "Therabody's smallest and lightest Theragun",
+        "3 speeds and 3 attachments",
+        "Connects to the Therabody app by Bluetooth"
+      ],
+      "catch": "It's small, so it's less powerful than full-size massage guns. Choose a bigger model for deep, large muscles.",
+      "added": "2026-12-03",
+      "image": "media/products/theragun-mini.jpg"
+    },
+    {
+      "slug": "vital-proteins-collagen-peptides",
+      "brand": "Vital Proteins",
+      "name": "Collagen Peptides, Unflavored",
+      "showcase": "wellness",
+      "list": "vitamins",
+      "asin": "B09BP3P58Q",
+      "maker_url": "https://www.vitalproteins.com/products/vp-collagen-peptides",
+      "why": "An unflavored powder that stirs into a morning coffee or smoothie without changing the taste.",
+      "facts": [
+        "Label: one daily serving \"supports healthy hair, skin, nails, bones and joints\"",
+        "Unflavored; dissolves in hot or cold drinks",
+        "Sourced from grass-fed, pasture-raised cattle",
+        "Now in a paperboard canister"
+      ],
+      "catch": "Bovine collagen, so it isn't vegetarian. Label statements aren't evaluated by the FDA. Ask your doctor before starting any supplement.",
+      "added": "2026-12-03",
+      "image": "media/products/vital-proteins-collagen-peptides.jpg"
+    },
+    {
+      "slug": "hatch-restore-3",
+      "brand": "Hatch",
+      "name": "Restore 3 Sunrise Alarm & Sound Machine",
+      "showcase": "wellness",
+      "list": "sleep-and-unwind",
+      "asin": "B0DLLSCVZW",
+      "maker_url": "https://www.hatch.co/restore",
+      "why": "Swaps a harsh phone alarm for gentle light and sound. A calm bedside piece that looks like decor.",
+      "facts": [
+        "Sunrise alarm that brightens gradually",
+        "Sleep sounds and wind-down content",
+        "Dimmable clock display",
+        "Fabric-and-wood finish"
+      ],
+      "catch": "Most of the premium content needs a Hatch+ subscription after the trial.",
+      "added": "2026-12-03",
+      "image": "media/products/hatch-restore-3.jpg"
+    },
+    {
+      "slug": "manta-sleep-mask",
+      "brand": "Manta Sleep",
+      "name": "Original Sleep Mask",
+      "showcase": "wellness",
+      "list": "sleep-and-unwind",
+      "asin": "B07PRG2CQY",
+      "maker_url": "https://www.mantasleep.com/products/manta-sleep-mask",
+      "why": "Complete darkness for naps, flights and early summer sunrises, without pressing on your lashes.",
+      "facts": [
+        "100% blackout, per the maker",
+        "Adjustable eye cups for a custom fit",
+        "Zero pressure on eyelids or lashes",
+        "Soft, breathable materials"
+      ],
+      "catch": "The eye cups make it bulkier than a flat silk mask. Side sleepers may need a few nights to adjust.",
+      "added": "2026-12-03",
+      "image": "media/products/manta-sleep-mask.jpg"
+    }
+  ]
 }
