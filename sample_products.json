@@ -1,0 +1,10 @@
+[
+  {"slug": "sample-knit", "name": "Sample: relaxed crew knit", "showcase": "outfits", "list": "neutral-capsule", "why": "Layout sample — a soft neutral layer that goes with everything.", "url": "#", "facts": ["Sample fact from the maker's page", "Sample fact two"], "catch": "Sample catch line.", "added": "2026-12-02"},
+  {"slug": "sample-trouser", "name": "Sample: wide-leg trouser", "showcase": "outfits", "list": "neutral-capsule", "why": "Layout sample — dresses up or down without trying.", "url": "#", "added": "2026-12-01"},
+  {"slug": "sample-tee", "name": "Sample: heavyweight tee", "showcase": "outfits", "list": "neutral-capsule", "why": "Layout sample — the base layer of the capsule.", "url": "#", "added": "2026-11-30"},
+  {"slug": "sample-blazer", "name": "Sample: unlined blazer", "showcase": "outfits", "list": "neutral-capsule", "why": "Layout sample — polish over a tee and denim.", "url": "#", "added": "2026-11-29"},
+  {"slug": "sample-throw", "name": "Sample: waffle throw", "showcase": "home", "list": "warm-minimal", "why": "Layout sample — texture that warms a room.", "url": "#", "added": "2026-11-28"},
+  {"slug": "sample-hoops", "name": "Sample: small gold hoops", "showcase": "accessories", "list": "everyday-gold", "why": "Layout sample — the pair you never take off.", "url": "#", "added": "2026-11-27"},
+  {"slug": "sample-oil", "name": "Sample: body oil", "showcase": "bodycare", "list": "daily-hydration", "why": "Layout sample — a slow-evening ritual.", "url": "#", "added": "2026-11-26"},
+  {"slug": "sample-tea", "name": "Sample: evening tea", "showcase": "wellness", "list": "sleep-and-unwind", "why": "Layout sample — a wind-down habit.", "url": "#", "added": "2026-11-25"}
+]

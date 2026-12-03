@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thestyleeditpicks.com/sitemap.xml

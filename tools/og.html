@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>render</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../brand/tokens.css">
+<style>
+/* Render page for share images, showcase tiles, avatar and banner. Not part of the site.
+   ?og&scene=N&mode=card|plain|avatar|banner&title=..&kicker=..&compose=right|center */
+html,body{margin:0;height:100%;background:var(--paper);overflow:hidden}
+.scene{position:absolute;inset:0;width:100%;height:100%}
+.veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,247,242,.94) 0%,rgba(250,247,242,.7) 36%,rgba(250,247,242,0) 60%)}
+.copy{position:absolute;left:72px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;max-width:500px;color:var(--ink)}
+.mark{font:500 22px/1 var(--serif);letter-spacing:.1em}
+.k{font:600 15px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:44px 0 18px}
+h1{font:400 66px/1.02 var(--serif);margin:0;letter-spacing:-.01em}
+h1 em{font-style:italic}
+.foot{position:absolute;left:72px;bottom:44px;font:400 17px/1 var(--sans);color:var(--muted);letter-spacing:.02em}
+.avatar{position:absolute;inset:0;display:grid;place-items:center}
+.avatar .m{font:400 calc(100vw * .42)/1 var(--serif);letter-spacing:-.04em;color:var(--ink);display:flex;align-items:baseline}
+.avatar .m i{font-style:italic;color:var(--accent);margin-left:-.06em}
+.avatar .ring{position:absolute;inset:7%;border:calc(100vw * .006) solid var(--ink);border-radius:50%;opacity:.9}
+.banner{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.banner .mark{font-size:96px;letter-spacing:.12em}
+.banner p{font:400 34px/1.3 var(--sans);color:var(--ink-2);margin:28px 0 0;letter-spacing:.02em}
+.bveil{position:absolute;inset:0;background:radial-gradient(42% 30% at 50% 50%,rgba(250,247,242,.92),rgba(250,247,242,0) 100%)}
+</style></head><body>
+<canvas class="scene" id="c"></canvas>
+<div id="ui"></div>
+<script>
+var q=new URLSearchParams(location.search),mode=q.get('mode')||'card',c=document.getElementById('c');
+c.setAttribute('data-scene',q.get('scene')||'0');
+c.setAttribute('data-compose',q.get('compose')||(mode==='card'?'right':'center'));
+if(mode==='card')c.setAttribute('data-shift','-1.05');
+var t=q.get('title')||'',k=q.get('kicker')||'',ui=document.getElementById('ui');
+function esc(s){return s.replace(/[&<>"]/g,function(x){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]})}
+if(mode==='card'){ui.innerHTML='<div class="veil"></div><div class="copy"><div class="mark">THE STYLE EDIT</div><div class="k">'+esc(k)+'</div><h1>'+esc(t).replace(/\*(.+?)\*/g,'<em>$1</em>')+'</h1></div><div class="foot">Edited everyday essentials</div>';}
+if(mode==='avatar'){c.style.display='none';ui.innerHTML='<div class="avatar"><div class="ring"></div><div class="m">S<i>e</i></div></div>';}
+if(mode==='banner'){ui.innerHTML='<div class="bveil"></div><div class="banner"><div><div class="mark">THE STYLE EDIT</div><p>Effortless, edited everyday essentials</p></div></div>';}
+if(mode==='avatar'){document.fonts.ready.then(function(){window.__sceneReady=true});}
+else{var s=document.createElement('script');s.src='../src/scene.js';document.body.appendChild(s);}
+</script>
+</body></html>

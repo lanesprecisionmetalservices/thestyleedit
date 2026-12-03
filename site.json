@@ -1,0 +1,155 @@
+{
+  "name": "The Style Edit",
+  "tagline": "Effortless, edited everyday essentials.",
+  "description": "Fewer, better things for the wardrobe, the home and the daily routine — chosen with care and checked against the maker.",
+  "base_url": "https://thestyleeditpicks.com",
+  "amazon_tag": "",
+  "storefront_url": "",
+  "updated": "2026-12-02",
+  "social": {
+    "instagram": "",
+    "tiktok": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "showcases": [
+    {
+      "slug": "outfits",
+      "name": "Outfits",
+      "scene": 1,
+      "kicker": "Capsule wardrobe",
+      "intro": "Neutral, hard-working pieces that layer together and outlast the season.",
+      "lists": [
+        {
+          "slug": "neutral-capsule",
+          "name": "The Neutral Capsule",
+          "blurb": "Ivory, camel, black and denim — the pieces everything else is built on."
+        },
+        {
+          "slug": "elevated-basics",
+          "name": "Elevated Basics",
+          "blurb": "Tees, knits and trousers with better fabric and a cleaner cut."
+        },
+        {
+          "slug": "weekend-ease",
+          "name": "Weekend Ease",
+          "blurb": "Relaxed, put-together layers for slow days and errands."
+        },
+        {
+          "slug": "workwear-edit",
+          "name": "The Workwear Edit",
+          "blurb": "Polished without trying: blazers, shirting and easy trousers."
+        }
+      ]
+    },
+    {
+      "slug": "home",
+      "name": "Home",
+      "scene": 2,
+      "kicker": "Warm minimalism",
+      "intro": "Quiet, useful pieces that make a room feel calm, warm and finished.",
+      "lists": [
+        {
+          "slug": "warm-minimal",
+          "name": "Warm Minimal Living",
+          "blurb": "Soft textures, natural tones and a few objects that matter."
+        },
+        {
+          "slug": "quiet-luxury",
+          "name": "Quiet Luxury Details",
+          "blurb": "Small upgrades — linens, glassware, lighting — that feel considered."
+        },
+        {
+          "slug": "organized-calm",
+          "name": "Organized Calm",
+          "blurb": "Storage that looks as good as it works."
+        },
+        {
+          "slug": "bed-and-bath",
+          "name": "Bed & Bath Retreat",
+          "blurb": "Bedding, towels and bath pieces for a softer daily reset."
+        }
+      ]
+    },
+    {
+      "slug": "accessories",
+      "name": "Accessories",
+      "scene": 3,
+      "kicker": "The finishing touch",
+      "intro": "Classic jewelry, structured bags and the details that finish an outfit.",
+      "lists": [
+        {
+          "slug": "everyday-gold",
+          "name": "Everyday Gold",
+          "blurb": "Fine, simple jewelry made to be worn every day."
+        },
+        {
+          "slug": "structured-bags",
+          "name": "Structured Bags",
+          "blurb": "Clean shapes that carry the day and still look sharp."
+        },
+        {
+          "slug": "sunglasses",
+          "name": "Sunglasses",
+          "blurb": "Timeless frames that suit most faces."
+        },
+        {
+          "slug": "belts-and-small-goods",
+          "name": "Belts & Small Goods",
+          "blurb": "Belts, wallets and the small things that tie it together."
+        }
+      ]
+    },
+    {
+      "slug": "bodycare",
+      "name": "Bodycare",
+      "scene": 4,
+      "kicker": "Spa at home",
+      "intro": "Clean, simple routines for skin and body — with claims taken straight from the label.",
+      "lists": [
+        {
+          "slug": "daily-hydration",
+          "name": "Daily Hydration",
+          "blurb": "Lotions, oils and balms for an easy everyday routine."
+        },
+        {
+          "slug": "clean-beauty",
+          "name": "Clean Beauty Staples",
+          "blurb": "Fewer, simpler products for a minimal routine."
+        },
+        {
+          "slug": "spa-at-home",
+          "name": "Spa at Home",
+          "blurb": "Bath, body and slow-evening rituals."
+        }
+      ]
+    },
+    {
+      "slug": "wellness",
+      "name": "Wellness",
+      "pillar": "Healthcare",
+      "scene": 5,
+      "kicker": "Daily wellness",
+      "intro": "Everyday wellness, sleep and unwind essentials. Label claims only — this is not medical advice.",
+      "note": "Product descriptions here repeat the maker's own label claims only. Nothing on this site is medical advice — check with your doctor before starting any supplement.",
+      "lists": [
+        {
+          "slug": "daily-wellness",
+          "name": "Daily Wellness",
+          "blurb": "Simple, everyday basics for feeling put-together."
+        },
+        {
+          "slug": "vitamins",
+          "name": "Vitamins & Supplements",
+          "blurb": "Everyday staples, described only by the maker's own label."
+        },
+        {
+          "slug": "sleep-and-unwind",
+          "name": "Sleep & Unwind",
+          "blurb": "Wind-down tools for a calmer evening routine."
+        }
+      ]
+    }
+  ],
+  "products": []
+}
